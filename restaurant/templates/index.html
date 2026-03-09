@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delish Bistro</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Reset & Basic Styling */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Roboto', sans-serif; }
+        body { background-color: #fff8f0; color: #333; line-height: 1.6; }
+        a { text-decoration: none; color: inherit; }
+
+        /* Header */
+        header {
+            background-color: #ff6f61;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+        }
+        header h1 { font-size: 2.5rem; }
+
+        /* Navigation */
+        nav { background-color: #fff3ee; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        nav ul { display: flex; justify-content: center; flex-wrap: wrap; list-style: none; }
+        nav ul li { margin: 10px 20px; }
+        nav ul li a { color: #ff6f61; font-weight: bold; transition: color 0.3s; }
+        nav ul li a:hover { color: #ff3b2e; }
+
+        /* Hero Section */
+        .hero {
+            background: url('hero-image.jpg') center/cover no-repeat;
+            height: 400px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+        }
+        .hero h2 { font-size: 3rem; }
+
+        /* Section Styles */
+        section { padding: 60px 20px; text-align: center; }
+        .features { display: flex; justify-content: center; flex-wrap: wrap; gap: 40px; }
+        .feature-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            width: 250px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+        }
+        .feature-card i { font-size: 3rem; color: #ff6f61; margin-bottom: 15px; }
+        .feature-card h3 { margin-bottom: 10px; font-family: 'Playfair Display', serif; }
+        .feature-card a { display: inline-block; margin-top: 10px; color: #ff6f61; font-weight: bold; }
+        .feature-card a:hover { color: #ff3b2e; }
+
+        /* Footer */
+        footer {
+            background-color: #ff6f61;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Delish Bistro</h1>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="dish.html">Dish Details</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+            <li><a href="reservation.html">Reservation</a></li>
+            <li><a href="confirmation.html">Confirmation</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="admin.html">Admin</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Experience Culinary Bliss</h2>
+    </section>
+
+    <!-- Features / Quick Links -->
+    <section>
+        <h2>Explore Our Services</h2>
+        <div class="features">
+            <div class="feature-card">
+                <i class="fas fa-utensils"></i>
+                <h3>View Menu</h3>
+                <p>Check out our delicious dishes and specials.</p>
+                <a href="menu.html">See Menu</a>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-shopping-cart"></i>
+                <h3>Order Online</h3>
+                <p>Place your order for pickup or delivery.</p>
+                <a href="cart.html">Order Now</a>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-calendar-alt"></i>
+                <h3>Reserve a Table</h3>
+                <p>Book your table easily and quickly online.</p>
+                <a href="reservation.html">Reserve</a>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-user"></i>
+                <h3>Your Profile</h3>
+                <p>Manage your orders and reservations.</p>
+                <a href="profile.html">View Profile</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2026 Delish Bistro. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
